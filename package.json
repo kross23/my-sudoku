@@ -1,0 +1,16 @@
+{
+  "name": "my-sudoku",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "sass": "^1.103.0",
+    "vite": "^8.2.0"
+  }
+}
